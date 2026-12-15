@@ -46,4 +46,4 @@ Use this example only for a new installation with `none` selected. Review and ap
 
 ---
 
-[Check versions before an upgrade](https://github.com/fjvbn2003/duet-lab/wiki/Engine-versions) · [Decide when to resume writes](https://github.com/fjvbn2003/duet-lab/wiki/Recovery-decisions)
+[Check versions before an upgrade](https://github.com/fjvbn2003/duet-lab/wiki/Engine-versions) · [Restore SQLite across hosts](https://github.com/fjvbn2003/duet-lab/wiki/SQLite-transfer)

@@ -30,4 +30,4 @@ Approver / decision and reason / stop conditions / next review
 
 ---
 
-[Install and roll back](https://github.com/fjvbn2003/duet-lab/wiki/Client-rollout) · [Find gaps and uncertain writes](https://github.com/fjvbn2003/duet-lab/wiki/Verify-data)
+[Restore SQLite across hosts](https://github.com/fjvbn2003/duet-lab/wiki/SQLite-transfer) · [Find gaps and uncertain writes](https://github.com/fjvbn2003/duet-lab/wiki/Verify-data)
