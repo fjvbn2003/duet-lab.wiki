@@ -10,6 +10,7 @@
 - [장애 시 쓰기 판단](https://github.com/fjvbn2003/duet-lab/wiki/Recovery-decisions-KO)
 - [누락·중복·불확실한 요청](https://github.com/fjvbn2003/duet-lab/wiki/Verify-data-KO)
 - [관측과 운영 도입 기준](https://github.com/fjvbn2003/duet-lab/wiki/Operations-KO)
+- [실패한 단계부터 확인하기](https://github.com/fjvbn2003/duet-lab/wiki/Troubleshooting-KO)
 - [첫 기여와 브랜치 전략](https://github.com/fjvbn2003/duet-lab/wiki/Contributing-KO)
 
 **English**
@@ -22,6 +23,7 @@
 - [Decide when to resume writes](https://github.com/fjvbn2003/duet-lab/wiki/Recovery-decisions)
 - [Find gaps and uncertain writes](https://github.com/fjvbn2003/duet-lab/wiki/Verify-data)
 - [Monitor and assess readiness](https://github.com/fjvbn2003/duet-lab/wiki/Operations)
+- [Troubleshoot a failed step](https://github.com/fjvbn2003/duet-lab/wiki/Troubleshooting)
 - [Make a first contribution](https://github.com/fjvbn2003/duet-lab/wiki/Contributing)
 
 [GitHub Releases](https://github.com/fjvbn2003/duet-lab/releases)

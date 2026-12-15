@@ -18,6 +18,7 @@ Follow one write through a broken replication link. Then choose whether to retry
 | [장애 시 쓰기 판단](https://github.com/fjvbn2003/duet-lab/wiki/Recovery-decisions-KO) | [Decide when to resume writes](https://github.com/fjvbn2003/duet-lab/wiki/Recovery-decisions) |
 | [누락·중복·불확실한 요청](https://github.com/fjvbn2003/duet-lab/wiki/Verify-data-KO) | [Find gaps and uncertain writes](https://github.com/fjvbn2003/duet-lab/wiki/Verify-data) |
 | [관측과 운영 도입 기준](https://github.com/fjvbn2003/duet-lab/wiki/Operations-KO) | [Monitor and assess readiness](https://github.com/fjvbn2003/duet-lab/wiki/Operations) |
+| [실패한 단계부터 확인하기](https://github.com/fjvbn2003/duet-lab/wiki/Troubleshooting-KO) | [Troubleshoot a failed step](https://github.com/fjvbn2003/duet-lab/wiki/Troubleshooting) |
 | [첫 기여와 브랜치 전략](https://github.com/fjvbn2003/duet-lab/wiki/Contributing-KO) | [Make a first contribution](https://github.com/fjvbn2003/duet-lab/wiki/Contributing) |
 
 > **서비스 노드는 두 대입니다.** 기존 쓰기 경로의 차단과 데이터 대조가 끝날 때까지 승격을 보류합니다. 운영자가 직접 복구를 승인합니다.

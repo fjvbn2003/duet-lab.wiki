@@ -28,4 +28,4 @@ Record the trusted origin, approved platform digest, config ID and ordered layer
 
 ---
 
-[Find gaps and uncertain writes](https://github.com/fjvbn2003/duet-lab/wiki/Verify-data) · [Make a first contribution](https://github.com/fjvbn2003/duet-lab/wiki/Contributing)
+[Find gaps and uncertain writes](https://github.com/fjvbn2003/duet-lab/wiki/Verify-data) · [Troubleshoot a failed step](https://github.com/fjvbn2003/duet-lab/wiki/Troubleshooting)

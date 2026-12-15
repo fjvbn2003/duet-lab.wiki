@@ -26,4 +26,4 @@ python3 -B examples/acknowledgements.py
 
 ---
 
-[관측과 운영 도입 기준](https://github.com/fjvbn2003/duet-lab/wiki/Operations-KO)
+[실패한 단계부터 확인하기](https://github.com/fjvbn2003/duet-lab/wiki/Troubleshooting-KO)

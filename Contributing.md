@@ -26,4 +26,4 @@ Keep keys, private addresses, customer records and internal logs out of public r
 
 ---
 
-[Monitor and assess readiness](https://github.com/fjvbn2003/duet-lab/wiki/Operations)
+[Troubleshoot a failed step](https://github.com/fjvbn2003/duet-lab/wiki/Troubleshooting)
