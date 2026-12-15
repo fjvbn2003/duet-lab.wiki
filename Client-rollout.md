@@ -23,9 +23,24 @@
 
 `stage` prepares the files. This `switch` command prints a plan. `none` means no version is active. On an existing installation compare `status` with the previous approval.
 
+### Activate only after reviewing the plan
+
+Use this example only for a new installation with `none` selected. Review and approve the target digest and list of tools on **B first**. This step activates clients for the current account. It leaves server write permissions alone. The last command prints the version of the included PostgreSQL tool.
+
+```sh
+(
+  set -eu
+  root="$HOME/duet-clients"
+  pin="${APPROVED_SHA256:?approved tar digest required}"
+  python3 -B duet-lab deploy switch --root "$root" --from none --to "$pin" --apply
+  tools=$(python3 -B duet-lab deploy path --root "$root" --expect-sha256 "$pin")
+  "$tools/bin/pgduet" --version
+)
+```
+
 ### One host at a time
 
-- Follow the [apply and rollback commands](https://github.com/fjvbn2003/duet-lab/blob/main/docs/deployment.md) on **B first**. Resolve the approved files with `deploy path`. Verify each client version and run its read-only checks. Confirm replication and write restrictions before proceeding to A.
+- Read the [update and rollback procedure](https://github.com/fjvbn2003/duet-lab/blob/main/docs/deployment.md). Use the approved directory from `deploy path`. Verify each client version and run its read-only checks. Confirm replication and write restrictions before proceeding to A.
 - After an interruption inspect `status` and `path` again. The switch may have taken effect despite an error. Preserve the evidence if the selection differs.
 - Keep the previous Lab, tar and approved digest together. Review the reverse plan with the current and previous digests as `--from` and `--to`. Reverting a client leaves applied SQL and data in place.
 
