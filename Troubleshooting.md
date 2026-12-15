@@ -23,6 +23,19 @@ python3 -B duet-lab doctor --tool sqliteduet --json --lang en
 
 **SQLite rejects a receipt.** Expect this only in step three of the [two-host exercise](https://github.com/fjvbn2003/duet-lab/wiki/SQLite-transfer). Otherwise check the pair name, key selection, B's original challenge, clock and age budget. Keep verification enabled and use a fresh challenge for each request.
 
+### SeaweedFS heartbeats are current but files are missing
+
+A healthy `check` shows that recent heartbeat files arrived. **It cannot confirm delivery of all 100 files.** After one partition test we waited 120 seconds for replication. A held 72 files and B held 100. The disk-loss drill stopped before it could destroy the only copies of 28 files.
+
+In a separate exercise we let A receive metadata while blocking reads of file contents from B. [The 3.85 copy routine](https://github.com/seaweedfs/seaweedfs/blob/7d7e06681dd40b3fd48be7d66b179ecdb31218e8/weed/replication/sink/filersink/filer_sink.go#L129-L135) logs a warning and returns on this error. After we restored the data path, A still lacked 28 files. Heartbeats looked healthy while [the independent inventory check](https://github.com/fjvbn2003/duet-lab/blob/main/monitoring/README.md) reported `tree_different` and `duet_weedduet_tree_verified 0`. This exercise does not establish the cause of the earlier partition failure.
+
+1. Stop writes and sync on both sides. Preserve both copies and logs. Look for `replicate entry chunks`. A file present on one side may represent an intentional deletion on the other.
+2. Check a closed directory against independent paths, sizes and digests. Stop if a file is absent on both sides or the copies disagree on contents. Consult a separate backup.
+3. Review direction, file count and byte limits in the [`restore-missing` procedure](https://github.com/fjvbn2003/weedduet/blob/3ef5ce00812f95dcff68b0c29eeac3e5ca22d081/docs/operations.md). In the exercise a limit of 27 copied nothing. After a separate approval step for 28 copies from B to A in the exercise, both sides matched all 100 files. Set limits from your own inventory.
+4. Resume sync and reread both copies. [Resuming writes](https://github.com/fjvbn2003/duet-lab/wiki/Recovery-decisions) requires a separate decision.
+
+### Comparing native SeaweedFS replication
+
 **SeaweedFS `make compare` stops after `Both copies of base.bin matched`.** [This test revision](https://github.com/fjvbn2003/weedduet/blob/3ef5ce00812f95dcff68b0c29eeac3e5ca22d081/test/compare_volumes.py) compares a single cluster with `001` placement against two independent sites. The first match confirms the contents of one file.
 
 On delayed scratch storage we observed just one writable volume in the [initial batch of six](https://github.com/seaweedfs/seaweedfs/blob/3.85/weed/topology/volume_growth.go#L50-L56) in 3.85. In another trial the new write timed out after 45 seconds with B down. In three trials that waited for all six volumes on both servers before stopping B, the old file was readable. The new upload returned HTTP 500 with an explicit placement error and the path remained absent. These observations give no time limit for other environments.
