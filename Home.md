@@ -8,6 +8,8 @@ A에서 주문을 받고 B에서 읽습니다. 두 노드 사이의 연결을 �
 Follow one write through a broken replication link. Then choose whether to retry it.
 [Replay a partition](https://fjvbn2003.github.io/duet-lab/) · [Try a second checkout](https://fjvbn2003.github.io/duet-lab/orders.html)
 
+[v0.1.0-rc.1 · 평가판 / Evaluation](https://github.com/fjvbn2003/duet-lab/releases/tag/v0.1.0-rc.1) · [검증](https://github.com/fjvbn2003/duet-lab/wiki/First-restore-KO) · [Verify](https://github.com/fjvbn2003/duet-lab/wiki/First-restore) · [Duet-offline.zip](https://github.com/fjvbn2003/duet-lab/releases/download/v0.1.0-rc.1/Duet-offline.zip)
+
 | 한국어 | English |
 | --- | --- |
 | [주문 두 건 복원하기](https://github.com/fjvbn2003/duet-lab/wiki/First-restore-KO) | [Restore two orders](https://github.com/fjvbn2003/duet-lab/wiki/First-restore) |

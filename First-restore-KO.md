@@ -8,6 +8,17 @@
 
 Linux 또는 macOS에서 Python 3.9 이상과 Python에 포함된 SQLite 3.31 이상을 사용합니다. 빈 작업 폴더에서 시작하세요. 운영 DB, 관리자 권한, Docker, pip는 필요 없습니다.
 
+[v0.1.0-rc.1 파일](https://github.com/fjvbn2003/duet-lab/releases/tag/v0.1.0-rc.1)에서 [Duet-offline.zip](https://github.com/fjvbn2003/duet-lab/releases/download/v0.1.0-rc.1/Duet-offline.zip)을 받으세요. [출처와 SHA-256 검증](https://github.com/fjvbn2003/duet-lab/blob/cdf1a56dbfc2272e77f3027e79156b3836201cdf/docs/release.ko.md)을 마치고 빈 디렉터리에 압축을 풉니다. 검토한 커밋과 해시는 독립적으로 보관하세요. GitHub가 자동으로 묶은 소스 파일에는 다른 도구가 들어 있지 않습니다.
+
+브라우저에서 `Duet/START.html`을 열면 실습 화면 여섯 개를 볼 수 있습니다. 실제 복원을 실행하려면 `Duet` 디렉터리에서 다음 두 명령을 차례로 실행하세요.
+
+```sh
+python3 -B duet-lab/duet-lab doctor --lang ko
+python3 -B duet-lab/duet-lab demo --lang ko
+```
+
+### Git으로 시작할 때
+
 
 인터넷에 연결된 환경에서는 Lab을 복제한 뒤 시험한 SQLite 클라이언트를 받아 해시를 확인하고 실행합니다.
 

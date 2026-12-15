@@ -8,6 +8,17 @@
 
 Use Linux or macOS with Python 3.9+ linked to SQLite 3.31+. Start in a fresh directory. You need no production access, administrator rights, Docker or pip.
 
+Get [Duet-offline.zip](https://github.com/fjvbn2003/duet-lab/releases/download/v0.1.0-rc.1/Duet-offline.zip) from [v0.1.0-rc.1](https://github.com/fjvbn2003/duet-lab/releases/tag/v0.1.0-rc.1). [Check provenance and SHA-256](https://github.com/fjvbn2003/duet-lab/blob/cdf1a56dbfc2272e77f3027e79156b3836201cdf/docs/release.md) before extracting into an empty directory. Keep the reviewed commit and digests independently. GitHub's generated source archive omits the other tools.
+
+Open `Duet/START.en.html` for six browser exercises. To perform a real restore, run both commands from `Duet`.
+
+```sh
+python3 -B duet-lab/duet-lab doctor
+python3 -B duet-lab/duet-lab demo
+```
+
+### From a Git checkout
+
 
 On a connected machine, clone the lab. It fetches a tested SQLite client and checks its hash before running it.
 
