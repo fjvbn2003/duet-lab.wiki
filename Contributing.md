@@ -18,7 +18,9 @@ python3 -B examples/acknowledgements.py
 1. Use one short-lived branch per change. Reproduce the failure, fix it and run the same test again. Preserve recorded measurements.
 2. Open a focused PR from your fork to `main`. Drafts are welcome. Include reproduction steps, before and after results, data risks and a rollback path.
 3. Cover refusals and interrupted retries for recovery behavior. Ask for a second review on authentication, storage formats and role transitions.
-4. For a Wiki correction include the page URL, proposed wording and observed output in an issue or a related `docs/` PR. Check that both languages describe the same result.
+4. For Wiki edits, update the two language editions in the [page sources](https://github.com/fjvbn2003/duet-lab/tree/main/wiki). Follow the [build instructions](https://github.com/fjvbn2003/duet-lab/blob/main/handbook/README.md) and include `docs/guide.html` in the same PR. A page title and corrected wording in an issue are enough for a typo.
+
+For first-use feedback, see the end of the [pilot](https://github.com/fjvbn2003/duet-lab/wiki/Pilot) and use **Try a restore** (`tryout.yml`). Keep internal worksheets private.
 
 [Full contributor guide](https://github.com/fjvbn2003/duet-lab/blob/main/CONTRIBUTING.md) · [Public CI](https://github.com/fjvbn2003/duet-lab/actions/workflows/ci.yml) · [Report a security issue privately](https://github.com/fjvbn2003/duet-lab/blob/main/SECURITY.md)
 

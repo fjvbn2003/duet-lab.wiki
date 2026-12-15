@@ -20,6 +20,7 @@ Follow one write through a broken replication link. Then choose whether to retry
 | [장애 시 쓰기 판단](https://github.com/fjvbn2003/duet-lab/wiki/Recovery-decisions-KO) | [Decide when to resume writes](https://github.com/fjvbn2003/duet-lab/wiki/Recovery-decisions) |
 | [누락·중복·불확실한 요청](https://github.com/fjvbn2003/duet-lab/wiki/Verify-data-KO) | [Find gaps and uncertain writes](https://github.com/fjvbn2003/duet-lab/wiki/Verify-data) |
 | [관측과 운영 도입 기준](https://github.com/fjvbn2003/duet-lab/wiki/Operations-KO) | [Monitor and assess readiness](https://github.com/fjvbn2003/duet-lab/wiki/Operations) |
+| [우리 팀에서 도입 시험하기](https://github.com/fjvbn2003/duet-lab/wiki/Pilot-KO) | [Run a pilot with your team](https://github.com/fjvbn2003/duet-lab/wiki/Pilot) |
 | [실패한 단계부터 확인하기](https://github.com/fjvbn2003/duet-lab/wiki/Troubleshooting-KO) | [Troubleshoot a failed step](https://github.com/fjvbn2003/duet-lab/wiki/Troubleshooting) |
 | [첫 기여와 브랜치 전략](https://github.com/fjvbn2003/duet-lab/wiki/Contributing-KO) | [Make a first contribution](https://github.com/fjvbn2003/duet-lab/wiki/Contributing) |
 
@@ -28,3 +29,5 @@ Follow one write through a broken replication link. Then choose whether to retry
 > **Two service nodes.** Keep B in its current role until an operator verifies that A cannot write, reconciles receipts and approves recovery.
 
 [브라우저에서 12개 실습 보기](https://fjvbn2003.github.io/duet-lab/tools.html?lang=ko) · [Evidence behind the examples](https://github.com/fjvbn2003/duet-lab/blob/main/docs/validation.md) · [Source](https://github.com/fjvbn2003/duet-lab)
+
+[검색·오프라인 저장](https://fjvbn2003.github.io/duet-lab/guide.html?lang=ko) · [Search or save the guide](https://fjvbn2003.github.io/duet-lab/guide.html?lang=en)

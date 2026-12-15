@@ -34,6 +34,8 @@ In a separate exercise we let A receive metadata while blocking reads of file co
 3. Review direction, file count and byte limits in the [`restore-missing` procedure](https://github.com/fjvbn2003/weedduet/blob/3ef5ce00812f95dcff68b0c29eeac3e5ca22d081/docs/operations.md). In the exercise a limit of 27 copied nothing. After a separate approval step for 28 copies from B to A in the exercise, both sides matched all 100 files. Set limits from your own inventory.
 4. Resume sync and reread both copies. [Resuming writes](https://github.com/fjvbn2003/duet-lab/wiki/Recovery-decisions) requires a separate decision.
 
+**Reproduce this on a disposable host.** The [28-file exercise](https://github.com/fjvbn2003/weedduet/blob/17c0801a7332d27d4a3fe12bf3453699bfd77932/test/results/partial-transfer.md) was added after the prerelease. At that commit, `make partial` stops at a preview. `make partial-restore` repeats the experiment on a fresh pair and repairs only the synthetic files. These targets are absent from the `v0.1.0-rc.1` ZIP. The `bin/weedduet` client is byte-identical to the one in the ZIP.
+
 ### Comparing native SeaweedFS replication
 
 **SeaweedFS `make compare` stops after `Both copies of base.bin matched`.** [This test revision](https://github.com/fjvbn2003/weedduet/blob/3ef5ce00812f95dcff68b0c29eeac3e5ca22d081/test/compare_volumes.py) compares a single cluster with `001` placement against two independent sites. The first match confirms the contents of one file.
@@ -49,4 +51,4 @@ Include the project and commit, OS, runtime versions, step, expected outcome and
 
 ---
 
-[Monitor and assess readiness](https://github.com/fjvbn2003/duet-lab/wiki/Operations) · [Make a first contribution](https://github.com/fjvbn2003/duet-lab/wiki/Contributing)
+[Run a pilot with your team](https://github.com/fjvbn2003/duet-lab/wiki/Pilot) · [Make a first contribution](https://github.com/fjvbn2003/duet-lab/wiki/Contributing)

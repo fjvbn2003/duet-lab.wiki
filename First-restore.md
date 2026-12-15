@@ -2,6 +2,8 @@
 
 ## Restore two orders
 
+**Set aside ten minutes for the exercise**, plus setup and download time. Stop if asked for a real database path or credentials.
+
 **An intact backup can omit the last order.** The [browser exercise](https://fjvbn2003.github.io/duet-lab/recovery.html) compares two recorded restores. The commands here create a real temporary SQLite database on your computer.
 
 ### Set up
@@ -19,7 +21,6 @@ python3 -B duet-lab/duet-lab demo
 
 ### From a Git checkout
 
-
 On a connected machine, clone the lab. It fetches a tested SQLite client and checks its hash before running it.
 
 ```sh
@@ -30,12 +31,19 @@ python3 -B duet-lab demo --fetch
 
 ### Read the result
 
-| Step | Expected observation |
-| --- | --- |
-| 1 | The lab backs up order 42, then adds order 43. |
-| 2 | The first file passes validation. Restoring it returns only 42. |
-| 3 | The receiver refuses the old file for a new request. This refusal is expected. |
-| 4 | A fresh backup restores both 42 and 43. |
+Expect these five lines from `demo`. **The rejection in step 3 is expected.**
+
+> `1. Backed up order 42, then accepted order 43.`
+>
+> `2. The backup passed its check. Only order 42 came back. Order 43 was missing.`
+>
+> `3. The first backup was rejected for the second request.`
+>
+> `4. A new backup restored both orders, 42 and 43.`
+>
+> `Temporary databases and key removed. No service contacted.`
+
+The backup check tells you whether the file is readable. To tell whether order 43 is present, compare restored rows with the list of accepted orders.
 
 The lab removes temporary keys and databases on normal exit. This single-host exercise leaves [transfer and freshness checks](https://github.com/fjvbn2003/duet-lab/blob/main/docs/standby.md) for your own pair.
 

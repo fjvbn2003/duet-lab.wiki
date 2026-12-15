@@ -34,6 +34,8 @@ python3 -B duet-lab doctor --tool sqliteduet --json --lang ko
 3. [`restore-missing` 절차](https://github.com/fjvbn2003/weedduet/blob/3ef5ce00812f95dcff68b0c29eeac3e5ca22d081/docs/operations.md)에 따라 복사 방향과 개수, 바이트 한도를 검토합니다. 실험에서는 27건 한도에서 0건을 복사했고, B에서 A로 28건을 복사하는 모의 승인 절차를 거친 뒤 양쪽에서 100건을 확인했습니다. 이 숫자를 운영 환경의 한도로 사용하지 마세요.
 4. 동기화를 재개한 뒤 양쪽 데이터를 다시 읽습니다. [쓰기 재개](https://github.com/fjvbn2003/duet-lab/wiki/Recovery-decisions-KO)는 별도 판단입니다.
 
+**격리 환경에서 재현하기** · 사전 릴리스 이후에 [28개 파일 누락 실습](https://github.com/fjvbn2003/weedduet/blob/17c0801a7332d27d4a3fe12bf3453699bfd77932/test/results/partial-transfer.md)을 추가했습니다. 해당 커밋의 `make partial`은 복사 전 미리보기에서 멈추고, `make partial-restore`는 새 시험 환경에서 합성 파일만 복원합니다. 두 명령은 `v0.1.0-rc.1` ZIP에 들어 있지 않습니다. `bin/weedduet`은 배포본과 동일합니다.
+
 ### SeaweedFS 기본 복제와 비교할 때
 
 **SeaweedFS `make compare`가 `Both copies of base.bin matched` 뒤에 멈춥니다.** [이 시험 코드](https://github.com/fjvbn2003/weedduet/blob/3ef5ce00812f95dcff68b0c29eeac3e5ca22d081/test/compare_volumes.py)는 단일 클러스터의 `001` 복제와 독립된 두 사이트를 비교합니다. 처음 나오는 파일 일치 메시지는 기존 파일 한 개만 확인한 결과입니다.
@@ -49,4 +51,4 @@ python3 -B duet-lab doctor --tool sqliteduet --json --lang ko
 
 ---
 
-[관측과 운영 도입 기준](https://github.com/fjvbn2003/duet-lab/wiki/Operations-KO) · [첫 기여와 브랜치 전략](https://github.com/fjvbn2003/duet-lab/wiki/Contributing-KO)
+[우리 팀에서 도입 시험하기](https://github.com/fjvbn2003/duet-lab/wiki/Pilot-KO) · [첫 기여와 브랜치 전략](https://github.com/fjvbn2003/duet-lab/wiki/Contributing-KO)
