@@ -31,4 +31,4 @@
 
 ---
 
-[Choose one of 12 tools](https://github.com/fjvbn2003/duet-lab/wiki/Choose-a-tool) · [Decide when to resume writes](https://github.com/fjvbn2003/duet-lab/wiki/Recovery-decisions)
+[Check versions before an upgrade](https://github.com/fjvbn2003/duet-lab/wiki/Engine-versions) · [Decide when to resume writes](https://github.com/fjvbn2003/duet-lab/wiki/Recovery-decisions)

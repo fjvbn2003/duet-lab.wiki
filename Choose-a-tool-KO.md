@@ -36,4 +36,4 @@
 
 ---
 
-[주문 두 건 복원하기](https://github.com/fjvbn2003/duet-lab/wiki/First-restore-KO) · [설치·업데이트·롤백](https://github.com/fjvbn2003/duet-lab/wiki/Client-rollout-KO)
+[주문 두 건 복원하기](https://github.com/fjvbn2003/duet-lab/wiki/First-restore-KO) · [시험한 버전과 업그레이드 점검](https://github.com/fjvbn2003/duet-lab/wiki/Engine-versions-KO)

@@ -4,6 +4,7 @@
 
 - [주문 두 건 복원하기](https://github.com/fjvbn2003/duet-lab/wiki/First-restore-KO)
 - [도구 12개 비교하기](https://github.com/fjvbn2003/duet-lab/wiki/Choose-a-tool-KO)
+- [시험한 버전과 업그레이드 점검](https://github.com/fjvbn2003/duet-lab/wiki/Engine-versions-KO)
 - [설치·업데이트·롤백](https://github.com/fjvbn2003/duet-lab/wiki/Client-rollout-KO)
 - [장애 시 쓰기 판단](https://github.com/fjvbn2003/duet-lab/wiki/Recovery-decisions-KO)
 - [누락·중복·불확실한 요청](https://github.com/fjvbn2003/duet-lab/wiki/Verify-data-KO)
@@ -14,6 +15,7 @@
 
 - [Restore two orders](https://github.com/fjvbn2003/duet-lab/wiki/First-restore)
 - [Choose one of 12 tools](https://github.com/fjvbn2003/duet-lab/wiki/Choose-a-tool)
+- [Check versions before an upgrade](https://github.com/fjvbn2003/duet-lab/wiki/Engine-versions)
 - [Install and roll back](https://github.com/fjvbn2003/duet-lab/wiki/Client-rollout)
 - [Decide when to resume writes](https://github.com/fjvbn2003/duet-lab/wiki/Recovery-decisions)
 - [Find gaps and uncertain writes](https://github.com/fjvbn2003/duet-lab/wiki/Verify-data)

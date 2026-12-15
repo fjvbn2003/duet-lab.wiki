@@ -36,4 +36,4 @@ The [comparison notes](https://github.com/fjvbn2003/duet-lab/blob/main/docs/comp
 
 ---
 
-[Restore two orders](https://github.com/fjvbn2003/duet-lab/wiki/First-restore) · [Install and roll back](https://github.com/fjvbn2003/duet-lab/wiki/Client-rollout)
+[Restore two orders](https://github.com/fjvbn2003/duet-lab/wiki/First-restore) · [Check versions before an upgrade](https://github.com/fjvbn2003/duet-lab/wiki/Engine-versions)
