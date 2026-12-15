@@ -1,0 +1,29 @@
+[Duet Lab](https://github.com/fjvbn2003/duet-lab/wiki) · [한국어](https://github.com/fjvbn2003/duet-lab/wiki/Contributing-KO)
+
+## Make a first contribution
+
+### Pick a small, reproducible case
+
+Complete the [exercise](https://fjvbn2003.github.io/duet-lab/manual.html) using only a keyboard, or model a receipt arriving after a timeout. Check [existing issues](https://github.com/fjvbn2003/duet-lab/issues) first. Use the tool's repository for client changes and Duet Lab for comparisons and cross-tool exercises.
+
+Clone your fork and add `upstream` as described in [Branches and releases](https://github.com/fjvbn2003/duet-lab/blob/main/BRANCHING.md). These commands run from the **Lab** root.
+
+```sh
+git fetch upstream main
+git switch -c test/late-receipt upstream/main
+python3 -B -m unittest discover -s tests
+python3 -B examples/acknowledgements.py
+```
+
+1. Use one short-lived branch per change. Reproduce the failure, fix it and run the same test again. Preserve recorded measurements.
+2. Open a focused PR from your fork to `main`. Drafts are welcome. Include reproduction steps, before and after results, data risks and a rollback path.
+3. Cover refusals and interrupted retries for recovery behavior. Ask for a second review on authentication, storage formats and role transitions.
+4. For a Wiki correction include the page URL, proposed wording and observed output in an issue or a related `docs/` PR. Check that both languages describe the same result.
+
+[Full contributor guide](https://github.com/fjvbn2003/duet-lab/blob/main/CONTRIBUTING.md) · [Public CI](https://github.com/fjvbn2003/duet-lab/actions/workflows/ci.yml) · [Report a security issue privately](https://github.com/fjvbn2003/duet-lab/blob/main/SECURITY.md)
+
+Keep keys, private addresses, customer records and internal logs out of public reports. Use a disposable host for container exercises.
+
+---
+
+[Monitor and assess readiness](https://github.com/fjvbn2003/duet-lab/wiki/Operations)

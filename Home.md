@@ -1,15 +1,25 @@
-## Duet Lab · Two nodes, one writer
+## 주문이 성공했는데 왜 B에서는 보이지 않을까요?
 
-A customer saw an order confirmation. Can you still find the order on the second node after the link breaks?
+A에서 주문을 받고 B에서 읽습니다. 두 노드 사이의 연결을 끊으면 무엇이 달라질까요?
+[연결을 끊어 보기](https://fjvbn2003.github.io/duet-lab/?lang=ko) · [주문을 다시 넣어 보기](https://fjvbn2003.github.io/duet-lab/orders.html?lang=ko)
 
-[Replay the partition](https://fjvbn2003.github.io/duet-lab/) · [Compare 12 tools](https://fjvbn2003.github.io/duet-lab/compare.html) · [Run the lab](https://github.com/fjvbn2003/duet-lab#readme)
+## A accepted the order. Can B read it?
 
-## 두 노드에서 주문을 복구할 수 있을까요?
+Follow one write through a broken replication link. Then choose whether to retry it.
+[Replay a partition](https://fjvbn2003.github.io/duet-lab/) · [Try a second checkout](https://fjvbn2003.github.io/duet-lab/orders.html)
 
-고객은 주문 완료 화면을 봤습니다. 두 노드의 연결이 끊겼을 때도 두 번째 노드에서 주문을 찾을 수 있는지 확인해 보세요.
+| 한국어 | English |
+| --- | --- |
+| [주문 두 건 복원하기](https://github.com/fjvbn2003/duet-lab/wiki/First-restore-KO) | [Restore two orders](https://github.com/fjvbn2003/duet-lab/wiki/First-restore) |
+| [도구 12개 비교하기](https://github.com/fjvbn2003/duet-lab/wiki/Choose-a-tool-KO) | [Choose one of 12 tools](https://github.com/fjvbn2003/duet-lab/wiki/Choose-a-tool) |
+| [설치·업데이트·롤백](https://github.com/fjvbn2003/duet-lab/wiki/Client-rollout-KO) | [Install and roll back](https://github.com/fjvbn2003/duet-lab/wiki/Client-rollout) |
+| [장애 시 쓰기 판단](https://github.com/fjvbn2003/duet-lab/wiki/Recovery-decisions-KO) | [Decide when to resume writes](https://github.com/fjvbn2003/duet-lab/wiki/Recovery-decisions) |
+| [누락·중복·불확실한 요청](https://github.com/fjvbn2003/duet-lab/wiki/Verify-data-KO) | [Find gaps and uncertain writes](https://github.com/fjvbn2003/duet-lab/wiki/Verify-data) |
+| [관측과 운영 도입 기준](https://github.com/fjvbn2003/duet-lab/wiki/Operations-KO) | [Monitor and assess readiness](https://github.com/fjvbn2003/duet-lab/wiki/Operations) |
+| [첫 기여와 브랜치 전략](https://github.com/fjvbn2003/duet-lab/wiki/Contributing-KO) | [Make a first contribution](https://github.com/fjvbn2003/duet-lab/wiki/Contributing) |
 
-[연결 단절 재현](https://fjvbn2003.github.io/duet-lab/?lang=ko) · [도구 12개 비교](https://fjvbn2003.github.io/duet-lab/compare.html?lang=ko) · [한국어 사용법](https://github.com/fjvbn2003/duet-lab/blob/main/README.ko.md)
-
-> Keep recovery manual. A failed health check cannot prove the old writer stopped.
+> **서비스 노드는 두 대입니다.** 기존 쓰기 경로의 차단과 데이터 대조가 끝날 때까지 승격을 보류합니다. 운영자가 직접 복구를 승인합니다.
 >
-> 자동으로 승격하지 않습니다. 상태 확인이 실패해도 기존 노드가 쓰기를 멈췄는지 별도로 확인해야 합니다.
+> **Two service nodes.** Keep B in its current role until an operator verifies that A cannot write, reconciles receipts and approves recovery.
+
+[브라우저에서 12개 실습 보기](https://fjvbn2003.github.io/duet-lab/tools.html?lang=ko) · [Evidence behind the examples](https://github.com/fjvbn2003/duet-lab/blob/main/docs/validation.md) · [Source](https://github.com/fjvbn2003/duet-lab)
